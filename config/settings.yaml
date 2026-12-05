@@ -1,0 +1,72 @@
+# Core Market-Making & Simulation Configuration
+instrument:
+  symbol: "YUBI-BOND-SIM"
+  tick_size: "0.01"
+  lot_size: "1"
+  min_order_qty: "1"
+  contract_multiplier: "1.0"
+
+market_data:
+  max_book_depth: 5
+  volatility_window: 30
+  trade_flow_window: 30
+  momentum_window: 10
+  stale_threshold_seconds: 5.0
+  min_price: "0.01"
+  max_price: "1000000.0"
+
+fair_value:
+  imbalance_alpha: 0.35
+  weighted_mid_weight: 0.40
+  momentum_weight: 0.25
+  trade_flow_weight: 0.20
+  liquidity_damping: 0.50
+
+pricing:
+  gamma: 0.15                   # Avellaneda-Stoikov risk aversion
+  kappa: 50.0                   # Order arrival sensitivity k (1 / price_unit)
+  horizon_tau: 1.0              # Normalized trading horizon tau
+  min_spread_ticks: 2
+  max_spread_ticks: 100
+  transaction_cost_bps: 0.5     # Explicit transaction cost buffer in bps
+  base_quote_size: "10"
+  volatility_spread_mult: 1.0
+  liquidity_spread_mult: 0.5
+
+toxicity:
+  weights:
+    order_book_imbalance: 0.15
+    order_flow_imbalance: 0.20
+    short_term_volatility: 0.15
+    trade_intensity: 0.15
+    price_momentum: 0.15
+    aggressive_direction: 0.10
+    adverse_selection_cost: 0.10
+  thresholds:
+    moderate: 25.0
+    high: 50.0
+    critical: 75.0
+  hysteresis_margin: 5.0
+  recovery_cooldown_ticks: 5
+  spread_multipliers:
+    low: 1.0
+    moderate: 1.6
+    high: 2.8
+    critical: 5.0
+  size_multipliers:
+    low: 1.0
+    moderate: 0.8
+    high: 0.4
+    critical: 0.2
+
+simulation:
+  random_seed: 42
+  num_steps: 1000
+  initial_mid_price: "100.00"
+  dt_seconds: 1.0
+  maker_fee_bps: 0.5
+  taker_fee_bps: 2.0
+  slippage_bps: 0.25
+  base_fill_probability: 0.60
+  market_impact_bps_per_unit: 0.05
+  annualization_periods_per_year: 252

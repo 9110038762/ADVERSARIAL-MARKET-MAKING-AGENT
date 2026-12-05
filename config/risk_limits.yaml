@@ -1,0 +1,15 @@
+# Independent Risk Engine Limits
+# Risk Engine strictly overrides Strategy outputs.
+limits:
+  max_position: "100"             # Absolute net position limit (shares/contracts)
+  max_order_qty: "25"             # Maximum single order quantity
+  max_gross_exposure: "15000.00"  # Max |long| + |short| notional exposure
+  max_notional_exposure: "12000.00"
+  max_position_utilization: 1.0   # |position| / max_position
+  max_daily_loss: "500.00"        # Absolute realized+unrealized loss trigger
+  max_drawdown: "600.00"          # Peak-to-trough equity drawdown limit
+  max_volatility: 0.08            # Per-step log-return volatility circuit breaker
+  max_spread_bps: 500.0           # Maximum allowed market spread before halting quotes
+  max_open_orders: 10             # Maximum simultaneous open orders
+  max_order_count_per_window: 200 # Rate cap per 100 ticks
+  kill_switch_cooldown_ticks: 20
