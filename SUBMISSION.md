@@ -3,7 +3,7 @@
 **Candidate Name:** [Anand Raj]  
 **Institution & Roll Identifier:** [VIT-AP | 23BCE8348]  
 **GitHub Repository Link:** [https://github.com/9110038762/ADVERSARIAL-MARKET-MAKING-AGENT]  
-**Target Commit Hash:** [Actual Git Commit SHA]
+**Target Commit Hash:** [734fa0140c2324570f1bb197dbe0e94fd46cac16]
 
 ## 1. Problem Definition
 Market makers earn the bid-ask spread by providing continuous two-sided liquidity, but face severe adverse selection when informed traders sweep stale quotes ahead of directional price jumps or toxic order-flow bursts. The challenge is to build a deterministic, risk-bounded automated market-making system that remains profitable in normal conditions while detecting toxic flow early and protecting capital under extreme stress.
