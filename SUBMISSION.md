@@ -1,7 +1,7 @@
 # Submission Header: Problem 3 – Adversarial Market-Making Agent
 
-**Candidate Name:** [Candidate Full Name]  
-**Institution & Roll Identifier:** [College Name | Roll Number]  
+**Candidate Name:** [Anand Raj]  
+**Institution & Roll Identifier:** [VIT-AP | 23BCE8348]  
 **GitHub Repository Link:** [Actual Repository URL]  
 **Target Commit Hash:** [Actual Git Commit SHA]
 
